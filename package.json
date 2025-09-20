@@ -1,0 +1,15 @@
+{
+  "devDependencies": {
+    "concurrently": "^9.2.1",
+    "live-server": "^1.2.2",
+    "sass": "^1.93.0"
+  },
+  "scripts": {
+    "scss": "sass --watch scss:css",
+    "serve": "live-server ./",
+    "dev": "concurrently \"npm run scss\" \"npm run serve\""
+  },
+  "dependencies": {
+    "server": "^1.0.42"
+  }
+}
